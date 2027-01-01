@@ -78,4 +78,4 @@ I'm especially curious about where sport and technology overlap, from performanc
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/srivasinipummi/)
+[LinkedIn](https://www.linkedin.com/in/srivasinipummiramagovindan/)
