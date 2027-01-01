@@ -1,50 +1,63 @@
-# Hi, I'm Srivasini (Ini) 👋
+# Hi, I'm Ini ✦
 
-I'm a second-year MEng Computer Science with Artificial Intelligence student at the University of Surrey, interested in software engineering, data engineering and motorsport technology.
+I'm Srivasini Pummi Ramagovindan, a second-year MEng Computer Science with Artificial Intelligence student at the University of Surrey.
 
-Previously a Software Development Intern at Xenovex Technologies, where I independently built an IT helpdesk management system using Python and Django.
+I'm interested in software engineering, data and the technology behind high-performance sport. I particularly enjoy building things that solve everyday problems and figuring out how they work behind the scenes.
 
-I'm particularly interested in how software and data can move beyond the screen and contribute to real-world engineering performance.
+Currently looking for a **2027/28 industrial placement** in software or data engineering.
 
-**Currently seeking a 2027/28 industrial placement in software or data engineering.**
+## What I work with
 
-## Technical Skills
+**Languages** · Python, Java, SQL, Haskell  
+**Web & Databases** · Django, Django REST Framework, SQLite, HTML, CSS, Bootstrap  
+**Tools & Testing** · Git, GitHub, GitLab, JUnit, Mockito, REST Assured, Figma
 
-- **Languages:** Python, Java, SQL, Haskell
-- **Frameworks & Databases:** Django, Django REST Framework, SQLite
-- **Tools & Testing:** Git, GitHub, GitLab, JUnit, Mockito, REST Assured, Figma
+## What I've built
 
-## Selected Projects
+### [IT Helpdesk Management System](https://github.com/Ini006/it-helpdesk-management-system)
 
-### Dottify — Music Management Application
-`Python` `Django` `SQLite` `Git`
+*Xenovex Technologies · Software Development Internship · August 2026*
 
-Built a relational music management application with a focus on data integrity and automation.
+A project I independently designed and developed during a two-week internship, learning Django along the way.
 
-- Automated CSV imports with duplicate prevention and transaction rollback.
-- Implemented statistical reporting and database validation.
-- Developed over 200 automated tests covering application functionality and data integrity.
+The challenge was to give employees a straightforward way to report IT issues while helping support staff keep track of outstanding requests.
 
-### IT Helpdesk Management System
-`Python` `Django` `HTML` `CSS`
+- Built separate employee and support dashboards.
+- Implemented authentication, ticket assignment and status tracking.
+- Designed relational database models for tickets and updates.
+- Presented the working prototype to my mentors.
 
-Designed and developed during my internship at Xenovex Technologies.
+`Python` `Django` `SQLite` `Bootstrap`
 
-- Implemented authentication and role-based access control.
-- Built searchable dashboards with ticket assignment and status tracking.
-- Incorporated feedback from senior developers throughout development.
+## University projects
+
+### Dottify
+`Python` `Django` `SQLite`
+
+A music management application that got me particularly interested in data integrity. What happens when the same dataset is imported twice, or an import fails halfway through?
+
+I explored these problems through automated CSV imports, database constraints and a suite of over 200 automated tests.
 
 ### CPU Scheduling Simulator
 `Java` `Python`
 
-Implemented and tested three CPU scheduling algorithms to explore how different scheduling strategies affect process execution and resource allocation.
+Implemented three CPU scheduling algorithms to explore how different approaches affect process execution and resource allocation.
 
-## Beyond the Keyboard
+### GameFinder
+`Figma` `UI/UX` `Data Modelling`
 
-Outside of programming, I'm part of the University of Surrey Badminton Development Team, hold a red belt in Taekwondo and serve as Events Manager for the University's Telugu Society.
+Worked within a team to prototype a game discovery and price comparison platform. I led the interface design, translating user stories into mock-ups and relationship diagrams.
 
-I'm always interested in opportunities that bring together technology, engineering and sport.
+*Academic source code is kept private to respect university assessment integrity.*
 
-## Connect
+## Beyond the keyboard
+
+When I'm not coding, you'll probably find me on a badminton court, organising events for Surrey's Telugu Society or dancing Bharatanatyam.
+
+I've also trained in Taekwondo for seven years, earning my red belt.
+
+I'm especially curious about where sport and technology overlap, from performance analytics to the engineering behind motorsport.
+
+---
 
 [LinkedIn](https://www.linkedin.com/in/srivasinipummi/)
