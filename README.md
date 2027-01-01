@@ -29,6 +29,24 @@ The challenge was to give employees a straightforward way to report IT issues wh
 
 `Python` `Django` `SQLite` `Bootstrap`
 
+## Personal Projects
+
+### Whack-a-Mole
+`Java` `Swing` `GUI Development` `Event-Driven Programming`
+
+A small desktop game I built outside university to explore
+Java Swing and interactive application development.
+
+- Implemented randomised character movement and score tracking.
+- Used timers and event listeners to manage gameplay.
+- Explored GUI design and game state management.
+
+Built while following a tutorial by
+[Kenny Yip Coding](https://www.youtube.com/watch?v=rIQksHTwZzA)
+as part of my independent learning.
+
+*Source code kept private due to third-party artwork.*
+
 ## University projects
 
 ### Dottify
